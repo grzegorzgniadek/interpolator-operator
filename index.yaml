@@ -295,6 +295,21 @@ entries:
   - annotations:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
+    appVersion: 0.15.8
+    created: "2026-12-11T22:03:54.999007383Z"
+    description: A Helm chart to distribute interpolator-operator
+    digest: f6f13385bf9512e29d24253ae07a487c79c4871bc9859b329663f7f168647686
+    keywords:
+    - kubernetes
+    - operator
+    name: interpolator-operator
+    type: application
+    urls:
+    - https://github.com/grzegorzgniadek/interpolator-operator/releases/download/interpolator-0.15.8/interpolator-operator-0.15.8.tgz
+    version: 0.15.8
+  - annotations:
+      kubebuilder.io/generated-by: kubebuilder
+    apiVersion: v2
     appVersion: 0.15.7
     created: "2026-11-22T16:01:39.193354309Z"
     description: A Helm chart to distribute interpolator-operator
@@ -487,4 +502,4 @@ entries:
     urls:
     - https://github.com/grzegorzgniadek/interpolator-operator/releases/download/interpolator-0.11.0/interpolator-operator-0.11.0.tgz
     version: 0.11.0
-generated: "2026-11-22T16:01:39.1934692Z"
+generated: "2026-12-11T22:03:54.999112299Z"
