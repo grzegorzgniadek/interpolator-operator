@@ -25,4 +25,3 @@ resources:
 - interpolator_admin_role.yaml
 - interpolator_editor_role.yaml
 - interpolator_viewer_role.yaml
-
